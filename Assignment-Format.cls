@@ -77,15 +77,13 @@
 
 \newcommand{\course}[1]{\def\@course{#1}}
 \newcommand{\duedate}[1]{\def\@duedate{#1}}
-\newcommand{\assignmenttitle}[1]{\def\@assignmenttitle{#1}}
 
 \newcommand{\setheader}{%
 	\@checkfield{@course}{Course}{\course{course name}}%
 	\@checkfield{@duedate}{Due date}{\institution{date}}%
-	\@checkfield{@assignmenttitle}{Assignment title}{\instructor{assignment title}}%
 	\begin{mdframed}[backgroundcolor=lightbrown]
 		\begin{center}
-			\Large{\textbf{\@course:\ \@assignmenttitle}}
+			\Large{\textbf{\@course:\ \@title}}
 
 			\normalsize{\@author}
 
