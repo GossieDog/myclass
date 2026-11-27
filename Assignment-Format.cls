@@ -54,8 +54,8 @@
 \RequirePackage{graphicx}
 \RequirePackage{enumitem}
 \RequirePackage{lipsum}
-\RequirePackage{mdframed}
-\usepackage{xcolor}
+\RequirePackage[xcolor]{mdframed}
+\definecolor{lightbrown}{HTML}{F2EFE9}
 
 %%%%%%%%%% QUOTES %%%%%%%%%%
 \RequirePackage{csquotes}
@@ -83,22 +83,28 @@
 	\@checkfield{@course}{Course}{\course{course name}}%
 	\@checkfield{@duedate}{Due date}{\institution{date}}%
 	\@checkfield{@assignmenttitle}{Assignment title}{\instructor{assignment title}}%
-	\begin{mdframed}[frametitle=\Large{\@course}\hfill \normalsize{\@author}, linewidth=2pt]
-		\textbf{\@assignmenttitle} \hfill Due \@duedate
+	\begin{mdframed}[backgroundcolor=lightbrown]
+		\begin{center}
+			\Large{\textbf{\@course:\ \@assignmenttitle}}
+
+			\normalsize{\@author}
+
+			\normalsize{\@duedate}
+		\end{center}
 	\end{mdframed}
 }
 
 %%%%%%%%%% ENVIRONMENTS %%%%%%%%%%
-\newenvironment{problem}
+\newenvironment{question}
 {
 	\stepcounter{mycounter}
-	\begin{mdframed}[linewidth=2pt, linecolor=white!75!black, frametitle=Question \themycounter, frametitlebackgroundcolor=white!75!black, backgroundcolor=white!95!black]}
+	\begin{mdframed}[frametitle=Question \themycounter, frametitlebackgroundcolor=lightbrown]}
 		{\end{mdframed}
 }
 
 \newenvironment{answer}
 {
-	\begin{mdframed}[topline=false,bottomline=false,rightline=false, linewidth=3pt, linecolor=white!75!black]}
+	\begin{mdframed}[topline=false,bottomline=false,rightline=false, linewidth=3pt, linecolor=lightbrown]}
 		{\end{mdframed}
 }
 
