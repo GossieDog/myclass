@@ -39,6 +39,7 @@
 	\AtBeginDocument{
 		\usepackage{tikzlings}
 		\setlength{\headheight}{45pt}
+		\fancyhf{}
 		\fancyhead[r]{\tikz{\tikzling[scale=0.4, signpost=\thepage]}}
 	}
 \else
@@ -118,6 +119,7 @@
 \RequirePackage{xparse}
 \RequirePackage{lipsum}
 \RequirePackage{xcolor}
+\RequirePackage{nth}
 \RequirePackage{enumitem}
 \RequirePackage{tabu}
 \RequirePackage{booktabs}
@@ -287,4 +289,5 @@
 	linkcolor    = black,
 	citecolor    = black
 }
+
 
