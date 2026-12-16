@@ -59,8 +59,11 @@
 
 \RequirePackage{fancyhdr}
 \pagestyle{fancy}
-\fancyhead[r]{}
+\fancyhf{}
+\fancyhead[l]{\leftmark}
+\fancyfoot[c]{\thepage}
 \setlength{\headheight}{27.1pt}
+\renewcommand{\chaptermark}[1]{\markboth{\MakeUppercase{#1}}{}}
 
 \setlength{\parindent}{0em}
 \setlength{\parskip}{0.5em}
@@ -85,6 +88,14 @@
 \titlespacing{\subsection}{0pt}{0pt}{0.5em}
 \titleformat{\subsubsection}{\normalsize\normalfont}{}{}{}
 \titlespacing{\subsubsection}{0pt}{0pt}{0.5em}
+
+% \RequirePackage{titletoc}
+% \titlecontents{chapter}[1em]{\normalfont\bfseries}{\contentslabel{1em}}{}{\titlerule*[0.5em]{.}\contentspage}
+% \titlecontents{section}[2em]{\normalfont}{}{}{\titlerule*[0.5em]{.}\contentspage}
+% \titlecontents{subsection}[3em]{\normalfont}{}{}{\titlerule*[0.5em]{.}\contentspage}
+% % \titlecontents{subsubsection}[1.5em]{\normalfont}{}{}{\titlerule*[1em]{.}\contentspage}
+% \titlecontents{figure}[0in]{\normalfont}{}{}{\titlerule*[1em]{.}\contentspage}
+% \titlecontents{table}[0in]{\normalfont}{}{}{\titlerule*[1em]{.}\contentspage}
 
 %%%%%%%%%% REFERENCES %%%%%%%%%%
 \RequirePackage[backend=biber]{biblatex}
