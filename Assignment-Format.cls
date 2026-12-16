@@ -46,9 +46,12 @@
 %%%%%%%%%% PAGE SETUP %%%%%%%%%%
 \RequirePackage[top=0.5in, left=0.5in, right=0.5in, bottom=0.75in]{geometry}
 
+\setlength{\parindent}{0em}
+\setlength{\parskip}{1em}
+
 %%%%%%%%%% DOUBLE SPACING %%%%%%%%%%
 \RequirePackage{setspace}
-\doublespacing
+\onehalfspacing
 
 \RequirePackage{xparse}
 \RequirePackage{graphicx}
@@ -56,6 +59,9 @@
 \RequirePackage{lipsum}
 \RequirePackage[xcolor]{mdframed}
 \definecolor{lightbrown}{HTML}{F2EFE9}
+
+\mdfdefinestyle{blue}{frametitlebackgroundcolor=blue!20!white}
+\mdfdefinestyle{red}{frametitlebackgroundcolor=red!20!white}
 
 %%%%%%%%%% QUOTES %%%%%%%%%%
 \RequirePackage{csquotes}
@@ -81,13 +87,13 @@
 \newcommand{\setheader}{%
 	\@checkfield{@course}{Course}{\course{course name}}%
 	\@checkfield{@duedate}{Due date}{\institution{date}}%
-	\begin{mdframed}[backgroundcolor=lightbrown]
+	\begin{mdframed}[]
 		\begin{center}
 			\Large{\textbf{\@course:\ \@title}}
 
 			\normalsize{\@author}
 
-			\normalsize{\@duedate}
+			\normalsize{Due:\ \@duedate}
 		\end{center}
 	\end{mdframed}
 }
