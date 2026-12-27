@@ -39,7 +39,6 @@
 \RequirePackage[american]{babel}
 
 \RequirePackage{newtxtext}
-% \RequirePackage[default]{sourcesanspro}
 
 %%%%%%%%%% GENERAL %%%%%%%%%%
 \RequirePackage{graphicx}
@@ -89,13 +88,10 @@
 \titleformat{\subsubsection}{\normalsize\normalfont}{}{}{}
 \titlespacing{\subsubsection}{0pt}{0pt}{0.5em}
 
-% \RequirePackage{titletoc}
-% \titlecontents{chapter}[1em]{\normalfont\bfseries}{\contentslabel{1em}}{}{\titlerule*[0.5em]{.}\contentspage}
-% \titlecontents{section}[2em]{\normalfont}{}{}{\titlerule*[0.5em]{.}\contentspage}
-% \titlecontents{subsection}[3em]{\normalfont}{}{}{\titlerule*[0.5em]{.}\contentspage}
-% % \titlecontents{subsubsection}[1.5em]{\normalfont}{}{}{\titlerule*[1em]{.}\contentspage}
-% \titlecontents{figure}[0in]{\normalfont}{}{}{\titlerule*[1em]{.}\contentspage}
-% \titlecontents{table}[0in]{\normalfont}{}{}{\titlerule*[1em]{.}\contentspage}
+\RequirePackage{titletoc}
+\titlecontents{chapter}{\normalfont\bfseries}{}{}{\titlerule*[0.5em]{.}\contentspage}
+\titlecontents{section}[2em]{\normalfont}{}{}{\titlerule*[0.5em]{.}\contentspage}
+\titlecontents{subsection}[4em]{\normalfont}{}{}{\titlerule*[0.5em]{.}\contentspage}
 
 %%%%%%%%%% REFERENCES %%%%%%%%%%
 \RequirePackage[backend=biber]{biblatex}
@@ -163,5 +159,5 @@
 	\end{titlepage}
 
 	\tableofcontents
-	\restoregeometry
+	\restoregeometry%
 }
