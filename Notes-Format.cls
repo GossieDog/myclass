@@ -89,7 +89,7 @@
 \titlespacing{\subsubsection}{0pt}{0pt}{0.5em}
 
 \RequirePackage{titletoc}
-\titlecontents{chapter}{\normalfont\bfseries}{}{}{\titlerule*[0.5em]{.}\contentspage}
+\titlecontents{chapter}[0em]{\normalfont\bfseries}{}{}{\titlerule*[0.5em]{.}\contentspage}
 \titlecontents{section}[2em]{\normalfont}{}{}{\titlerule*[0.5em]{.}\contentspage}
 \titlecontents{subsection}[4em]{\normalfont}{}{}{\titlerule*[0.5em]{.}\contentspage}
 
