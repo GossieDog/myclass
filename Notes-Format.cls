@@ -108,6 +108,8 @@
 	citecolor    = black      % Color of citations
 }
 
+\RequirePackage[acronym]{glossaries}
+
 %%%%%%%%%% INTERNAL REFERENCES %%%%%%%%%%
 \usepackage{cleveref}
 

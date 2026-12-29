@@ -290,4 +290,4 @@
 	citecolor    = black
 }
 
-
+\RequirePackage[acronym]{glossaries}
